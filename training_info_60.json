@@ -1,0 +1,14 @@
+{
+    "metrics": {
+        "MAE": 0.9253333333333333,
+        "RMSE": 1.336662510384228,
+        "Accuracy_Perfect": 39.733333333333334,
+        "Accuracy_\u00b11": 76.66666666666667,
+        "Accuracy_\u00b12": 92.46666666666667
+    },
+    "training_date": "2025-11-27 15:51:45",
+    "epochs_trained": 90,
+    "best_val_loss": 0.09840381890535355,
+    "final_val_loss": 0.10330763459205627,
+    "input_length": 60
+}
