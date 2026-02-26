@@ -1,0 +1,15 @@
+{
+    "metrics": {
+        "MAE": 0.7293333333333333,
+        "RMSE": 1.162067123706716,
+        "Accuracy_Perfect": 49.85333333333333,
+        "Accuracy_\u00b11": 83.36666666666666,
+        "Accuracy_\u00b12": 95.42666666666668
+    },
+    "training_date": "2026-02-26 04:45:34",
+    "epochs_trained": 155,
+    "best_val_loss": 0.020624343305826187,
+    "input_length": 60,
+    "loss": "huber",
+    "dataset": "gravity_dataset_v2.npz"
+}
